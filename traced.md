@@ -57,3 +57,11 @@ In an era saturated with sensing systems — where tracking has become invisible
 https://drive.google.com/file/d/1XMAoQvaUhx3vG44utWOsNux1xJmysYNA/preview
 
 ![](/_astro/traced_04.Dq-LZNVV_Z2dOyuJ.webp)
+
+![](/_astro/traced_gwangju_01.BbCauMVe_7KiRn.webp)
+
+![](/_astro/traced_gwangju_02.erKLlgMB_Z175qCI.webp)
+
+![](/_astro/traced_gwangju_03.CLsLNyhZ_1nUAwf.webp)
+
+(攝影：凌瑋隆 Lin Wei-Lung，國立臺灣美術館提供)
